@@ -21,16 +21,14 @@ All notes, photos, videos, voice recordings, tags, and sensor readings are store
 
 *(You can also view the built-in step-by-step **Backup & Import Guide** inside Settings.)*
 
-### 3. What happens to my records if I cancel a Pro subscription?
-**Your data is never locked or deleted.** Even if your subscription expires or is canceled, all existing records — including those beyond the 10-record free limit — remain 100% readable, playable, exportable, and deletable. You simply cannot create new records above 10 unless you re-subscribe or reduce active records below 10.
+### 3. Does Pocket Sanctum require a subscription?
+**No.** Pocket Sanctum Pro is a **one-time Lifetime purchase** — pay once, unlock unlimited records forever, with zero recurring fees. Every feature is unlocked in the Free tier up to 10 active records so you can test everything before purchasing.
 
-### 4. How do I restore my Pro subscription or Lifetime purchase?
+### 4. How do I restore my Pro Lifetime purchase on a new device?
 Open **Settings → Restore Purchases** (or tap **Restore Purchases** on the Pro upgrade screen). Make sure you are signed into the same Apple Account used for the original purchase.
 
-### 5. How do I manage or cancel an auto-renewing subscription?
-Subscriptions are managed directly by Apple:
-- Open iOS **Settings → [Your Name] → Subscriptions → Pocket Sanctum**.
-- From there you can switch between Monthly and Yearly plans or cancel anytime.
+### 5. What if I purchased a legacy subscription earlier?
+If you have an earlier subscription plan, you can manage or cancel it anytime in iOS **Settings → [Your Name] → Subscriptions → Pocket Sanctum**. Your existing records are never locked or deleted.
 
 ### 6. Why don't I see the "AI Summarize" button?
 **AI Summarize** uses Apple's on-device **Apple Intelligence (`FoundationModels`)** and strictly offline speech/image analysis. The button appears automatically only when:
