@@ -1,7 +1,7 @@
 # Terms of Use — PocketSanctum
 
 **Effective Date:** 2026-11-27  
-**Last Updated:** 2026-11-27  
+**Last Updated:** 2026-12-11  
 **Contact:** [seokhotech@gmail.com](mailto:seokhotech@gmail.com)
 
 Please read these Terms of Use ("Terms") carefully before using **PocketSanctum** ("the App"). By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree, please do not use the App.
@@ -27,22 +27,18 @@ PocketSanctum is a **100% local, offline-only application** with no cloud synchr
 
 ---
 
-## 3. Free Tier, Pro Subscriptions & Lifetime Purchases
+## 3. Free Tier & Pro Lifetime Purchase
 
-PocketSanctum offers both a free tier and optional paid upgrades via Apple In-App Purchases:
+PocketSanctum offers both a free tier and an optional one-time paid upgrade via Apple In-App Purchase:
 
-- **Free Tier:** Allows you to store up to **10 active records** with core local features.
-- **PocketSanctum Pro:** Unlocks unlimited active records and full access to Pro features through:
-  - **Auto-Renewing Subscriptions** (e.g., Monthly or Annual plans); or
-  - **Lifetime Purchase** (a one-time non-consumable purchase).
+- **Free Tier:** Allows you to store up to **10 active records** with all core local features unlocked.
+- **PocketSanctum Pro (Lifetime):** A **one-time, non-consumable purchase** that permanently unlocks unlimited active records — no subscription or recurring fees.
 
-### Billing, Auto-Renewal & Cancellation Terms (App Store)
+### Billing, Restore & Legacy Subscription Terms (App Store)
 - Payment will be charged to your **Apple Account** at confirmation of purchase.
-- Auto-renewing subscriptions automatically renew at the end of each billing period unless auto-renew is turned off at least **24 hours before the end of the current period**.
-- Your Apple Account will be charged for renewal within 24 hours prior to the end of the current period at the applicable subscription price.
-- You can manage or cancel your subscription at any time in **iOS Settings > [Your Name] > Subscriptions**.
+- You can restore your Pro Lifetime purchase on any compatible device signed into the same Apple Account via **Settings > Restore Purchases**.
 - All billing, pricing localization, taxes, and refund requests are handled exclusively by **Apple** through the App Store.
-- **Your Data Is Never Held Hostage:** If a Pro subscription expires or is cancelled and you return to the Free Tier, **all your existing records remain completely intact, readable, playable, exportable, and deletable** on your device; only creating new records above the Free Tier limit is paused until you re-subscribe or reduce active records below the limit.
+- **Legacy Subscriptions (if applicable):** If you previously purchased a legacy auto-renewing subscription before subscriptions were discontinued, you may manage or cancel it anytime in **iOS Settings > [Your Name] > Subscriptions**. Even if a legacy subscription expires or is cancelled, all existing records remain completely intact, readable, playable, exportable, and deletable on your device.
 
 ---
 
